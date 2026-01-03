@@ -1,0 +1,114 @@
+[{
+  "_id": "68c923ad5f9d02041d67e001",
+  "Code": "SINGL",
+  "Name": "Single Entry",
+  "Description": "Visa allows a single entry into the country; expires once you leave.",
+  "Status": "Active",
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-01-27T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-01-27T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  }
+},
+{
+  "_id": "68c923ad5f9d02041d67e002",
+  "Code": "DBLNT",
+  "Name": "Double Entry",
+  "Description": "Visa permits two entries within its validity period.",
+  "Status": "Active",
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-01-27T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-01-27T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  }
+},
+{
+  "_id": "68c923ad5f9d02041d67e003",
+  "Code": "MULTI",
+  "Name": "Multiple Entry",
+  "Description": "Visa allows multiple entries within its validity period.",
+  "Status": "Active",
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-01-27T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-01-27T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  }
+},
+{
+  "_id": "68c923ad5f9d02041d67e004",
+  "Code": "TRPLE",
+  "Name": "Triple Entry",
+  "Description": "Visa permits three entries within its validity period.",
+  "Status": "Active",
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-01-27T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-01-27T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  }
+},
+{
+  "_id": "68c923ad5f9d02041d67e005",
+  "Code": "UNLTD",
+  "Name": "Unlimited Entry",
+  "Description": "Visa allows unlimited entries within its validity period.",
+  "Status": "Active",
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-01-27T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-01-27T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  }
+},
+{
+  "_id": "68c923ad5f9d02041d67e006",
+  "Code": "TRAN",
+  "Name": "Transit Visa",
+  "Description": "Short-term visa allowing travel through the country en route to another destination.",
+  "Status": "Active",
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-01-27T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-01-27T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  }
+}]

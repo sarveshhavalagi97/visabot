@@ -1,0 +1,27 @@
+[{
+  "_id": "68e3911a872198361965ba6b",
+  "SkuCode": "UAE_TOUR_30D_SGL_001",
+  "IsoCode2": "AE",
+  "PurposeCode": "TOURS",
+  "TravelerCategory": "Adult",
+  "ValidityAndStayRules": {
+    "EntryTypeCode": "SGL",
+    "ValidityCode": "VV90D",
+    "StayDurationCode": "ST30D",
+    "ModeCode": "EVIS",
+    "ProcessingCode": "STAND"
+  },
+  "Status": "DRAFT",
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-01-27T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-01-27T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  }
+}]

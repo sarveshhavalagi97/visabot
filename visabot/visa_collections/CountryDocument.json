@@ -1,0 +1,320 @@
+[
+{
+  "_id": "68e761a7c3599f253833c21f",
+  "IsoCode2": "IN",
+  "Documents": [
+    {
+      "Code": "PASSPORT",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "PHOTO",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "VISA_APP",
+      "Contents": {
+        "en-US": {
+          "Name": "Visa Application Form",
+          "Description": "Duly filled and signed online visa application form.",
+          "Notes": "The form must be printed after online submission."
+        },
+        "ar-AE": {
+          "Name": "نموذج طلب التأشيرة",
+          "Description": "نموذج طلب التأشيرة الإلكتروني مملوءًا وموقعًا بشكل صحيح.",
+          "Notes": "يجب طباعة النموذج بعد التقديم عبر الإنترنت."
+        }
+      },
+      "Type": "pdf",
+      "Icon": "visa_form.png",
+      "IsMandatory": true,
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "PHOTO",
+      "Contents": {
+        "en-US": {
+          "Name": "Photograph",
+          "Description": "Two recent 2x2 inch passport-size photographs with white background.",
+          "Notes": "Photo must be matte or semi-matte finish and show a full-face front view."
+        },
+        "ar-AE": {
+          "Name": "الصورة الفوتوغرافية",
+          "Description": "صورتان حديثتان مقاس 2x2 بوصة بحجم جواز السفر بخلفية بيضاء.",
+          "Notes": "يجب أن تكون الصورة ذات ملمس غير لامع أو شبه لامع وتظهر وجهًا كاملاً من الأمام."
+        }
+      },
+      "Type": "jpg/png",
+      "Icon": "photo.png",
+      "IsMandatory": true,
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "FIN_DOCS",
+      "Contents": {
+        "en-US": {
+          "Name": "Financial Documents",
+          "Description": "Proof of sufficient funds to cover the stay in India (e.g., bank statements for last 6 months).",
+          "Notes": "Documents must be recent and show a stable financial history."
+        },
+        "ar-AE": {
+          "Name": "المستندات المالية",
+          "Description": "إثبات وجود أموال كافية لتغطية فترة الإقامة في الهند (مثل كشوف الحساب البنكية لآخر 6 أشهر).",
+          "Notes": "يجب أن تكون المستندات حديثة وتظهر تاريخًا ماليًا مستقرًا."
+        }
+      },
+      "Type": "pdf/jpg/png",
+      "Icon": "bank.png",
+      "IsMandatory": true,
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "ITINERARY",
+      "Contents": {
+        "en-US": {
+          "Name": "Travel Itinerary",
+          "Description": "Detailed flight itinerary showing entry and exit from India.",
+          "Notes": "Round-trip flight booking is recommended."
+        },
+        "ar-AE": {
+          "Name": "برنامج الرحلة",
+          "Description": "برنامج رحلة مفصل يوضح مواعيد الدخول والخروج من الهند.",
+          "Notes": "يوصى بحجز تذكرة طيران ذهاب وعودة."
+        }
+      },
+      "Type": "pdf",
+      "Icon": "itinerary.png",
+      "IsMandatory": false,
+      "Status": "ACTIVE"
+    }
+  ],
+  "Meta": {
+    "Note": "Specific document requirements may vary based on visa type (e.g., Tourist, Business, Medical)."
+  },
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-01-27T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-01-27T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  },
+  "SchemaVersion": "v1"
+},
+
+{
+  "_id": "68e761a7c3599f253833c21e",
+  "IsoCode2": "AE",
+  "Documents": [
+    {
+      "Code": "PASSPORT",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "PHOTO",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "NAT_ID",
+      "Contents": {
+        "en-US": {
+          "Name": "Emirates ID",
+          "Description": "National ID card issued by UAE government for residents.",
+          "Notes": ""
+        },
+        "ar-AE": {
+          "Name": "بطاقة الهوية الإماراتية",
+          "Description": "بطاقة الهوية الوطنية الصادرة عن حكومة الإمارات للمقيمين.",
+          "Notes": ""
+        }
+      },
+      "Type": "jpg/png/pdf",
+      "Icon": "eid.png",
+      "IsMandatory": true,
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "RES_VISA",
+      "Contents": {
+        "en-US": {
+          "Name": "UAE Residence",
+          "Description": "UAE residence visa sticker or visa copy for residents.",
+          "Notes": ""
+        },
+        "ar-AE": {
+          "Name": "تأشيرة الإقامة الإماراتية",
+          "Description": "ملصق أو نسخة من تأشيرة الإقامة في الإمارات للمقيمين.",
+          "Notes": ""
+        }
+      },
+      "Type": "jpg/png/pdf",
+      "Icon": "res.png",
+      "IsMandatory": true,
+      "Status": "ACTIVE"
+    }
+  ],
+  "Meta": {},
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-01-27T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-01-27T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  },
+  "SchemaVersion": "v1"
+},
+
+{
+  "_id": "68e761a7c3599f253833c220",
+  "IsoCode2": "US",
+  "Documents": [
+    {
+      "Code": "PASSPORT",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "PHOTO",
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "DS160_CONF",
+      "Contents": {
+        "en-US": {
+          "Name": "DS-160 Confirmation Page",
+          "Description": "The confirmation page of the online Nonimmigrant Visa Application (Form DS-160) with barcode.",
+          "Notes": "Must be brought to the visa interview."
+        },
+        "ar-AE": {
+          "Name": "صفحة تأكيد DS-160",
+          "Description": "صفحة التأكيد الخاصة بنموذج طلب التأشيرة غير المهاجرة عبر الإنترنت (نموذج DS-160) مع الرمز الشريطي.",
+          "Notes": "يجب إحضارها إلى مقابلة التأشيرة."
+        }
+      },
+      "Type": "pdf",
+      "Icon": "ds160.png",
+      "IsMandatory": true,
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "VISA_FEE",
+      "Contents": {
+        "en-US": {
+          "Name": "Visa Fee Receipt",
+          "Description": "Receipt confirming payment of the non-refundable visa application fee.",
+          "Notes": "This receipt is obtained after paying the MRV fee."
+        },
+        "ar-AE": {
+          "Name": "إيصال رسوم التأشيرة",
+          "Description": "إيصال يؤكد دفع رسوم طلب التأشيرة غير القابلة للاسترداد.",
+          "Notes": "يتم الحصول على هذا الإيصال بعد دفع رسوم MRV."
+        }
+      },
+      "Type": "pdf/jpg/png",
+      "Icon": "receipt.png",
+      "IsMandatory": true,
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "APPT_LTR",
+      "Contents": {
+        "en-US": {
+          "Name": "Appointment Letter",
+          "Description": "The official letter confirming the date and time of your visa interview at the U.S. Embassy or Consulate.",
+          "Notes": ""
+        },
+        "ar-AE": {
+          "Name": "خطاب الموعد",
+          "Description": "الخطاب الرسمي الذي يؤكد تاريخ ووقت مقابلة التأشيرة في السفارة أو القنصلية الأمريكية.",
+          "Notes": ""
+        }
+      },
+      "Type": "pdf",
+      "Icon": "appointment.png",
+      "IsMandatory": true,
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "FIN_EVIDENCE",
+      "Contents": {
+        "en-US": {
+          "Name": "Evidence of Financial Means",
+          "Description": "Documents proving you can financially support your stay in the U.S. (e.g., bank statements, sponsorship letter, employment verification).",
+          "Notes": "Must demonstrate ability to cover all costs without working in the U.S."
+        },
+        "ar-AE": {
+          "Name": "إثبات القدرة المالية",
+          "Description": "مستندات تثبت قدرتك على تحمل تكاليف إقامتك في الولايات المتحدة (مثل كشوف الحساب البنكية، خطاب الكفالة، إثبات التوظيف).",
+          "Notes": "يجب أن تظهر القدرة على تغطية جميع التكاليف دون العمل في الولايات المتحدة."
+        }
+      },
+      "Type": "pdf/jpg/png",
+      "Icon": "finance.png",
+      "IsMandatory": true,
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "TRAVEL_PLAN",
+      "Contents": {
+        "en-US": {
+          "Name": "Travel Itinerary",
+          "Description": "Detailed travel plans including flight reservations and accommodation details.",
+          "Notes": "Round-trip ticket is recommended to demonstrate intent to return."
+        },
+        "ar-AE": {
+          "Name": "برنامج السفر",
+          "Details": "خطط سفر مفصلة تشمل حجوزات الطيران وتفاصيل الإقامة.",
+          "Notes": "يوصى بتذكرة ذهاب وعودة لإثبات النية للعودة."
+        }
+      },
+      "Type": "pdf",
+      "Icon": "itinerary.png",
+      "IsMandatory": false,
+      "Status": "ACTIVE"
+    },
+    {
+      "Code": "INVITATION_LTR",
+      "Contents": {
+        "en-US": {
+          "Name": "Invitation Letter",
+          "Description": "If visiting friends or family, include an invitation letter from host in the U.S.",
+          "Notes": "Should include host's contact information and relationship to applicant."
+        },
+        "ar-AE": {
+          "Name": "خطاب الدعوة",
+          "Description": "إذا كنت تزور أصدقاء أو عائلة، قم بتضمين خطاب دعوة من المضيف في الولايات المتحدة.",
+          "Notes": "يجب أن يتضمن معلومات الاتصال بالمضيف والعلاقة بمقدم الطلب."
+        }
+      },
+      "Type": "pdf/jpg/png",
+      "Icon": "invitation.png",
+      "IsMandatory": false,
+      "Status": "ACTIVE"
+    }
+  ],
+  "Meta": {
+    "Note": "Additional documents like previous US visas, employment verification, or family records may be required depending on the specific visa category."
+  },
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-01-27T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-01-27T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  },
+  "SchemaVersion": "v1"
+}
+]

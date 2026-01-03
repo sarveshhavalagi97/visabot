@@ -1,0 +1,31 @@
+[{
+  "_id": "6512bd43d9caa6e02c990b0a",
+  "IsoCode2": "IN",
+  "Flag": {
+    "FileName": "india.png"
+  },
+  "Images": [
+    {
+      "FileName": "tajmahal.jpg"
+    },
+    {
+      "FileName": "gateway.jpg"
+    }
+  ],
+  "Video": {
+    "FileName": "india.mp4"
+  },
+  "Status": "ACTIVE",
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-01-27T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-01-27T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  }
+}]

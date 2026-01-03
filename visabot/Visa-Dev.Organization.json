@@ -1,0 +1,54 @@
+[{
+  "_id": "68db81c3872198361965b8c9",
+  "Name": "Musafir Global Ltd.",
+  "LegalName": "Musafir Global Limited",
+  "IsoCode2": "AE",
+  "CountryName": "United Arab Emirates",
+  "CurrencyCode": "USD",
+  "IataTimeZone": "Asia/Dubai",
+  "Logo": "musafir-logo.png",
+  "Address": {
+    "LegalAddress": {
+      "AddressLine1": "Sheikh Zayed Road, Near Emirates Towers",
+      "AddressLine2": "Business Bay",
+      "City": "",
+      "State": "Dubai",
+      "CountryCode": "AE",
+      "PostalCode": "00000"
+    },
+    "BillingAddress": null,
+    "IsBillingSameAsLegalAddress": true
+  },
+  "Finance": {
+    "TrnType": "VAT",
+    "Trn": "123456789000003",
+    "RegistrationNumber": "REG-987654",
+    "FiscalYearStart": "AUG 20",
+    "UploadedDocuments": [
+      {
+        "Name": "Sharma ticket.pdf",
+        "Url": "uploads/67a2fcd3aa0b5f0619638c3d/68d1cb1898488450af324274/1e62928cd216…",
+        "MediaType": "application/pdf",
+        "Status": "INACTIVE",
+        "UpdatedAt": {
+          "$date": "2025-09-19T06:49:47.847Z"
+        }
+      }
+    ]
+  },
+  "Status": "ACTIVE",
+  "Tracking": {
+    "CreatedBy": "",
+    "CreatedAt": {
+      "$date": {
+        "$numberLong": "-62135596800000"
+      }
+    },
+    "CreatedIp": "",
+    "ModifiedBy": "68c515a608841db9fa9fdc41",
+    "ModifiedAt": {
+      "$date": "2025-09-26T07:10:20.932Z"
+    },
+    "ModifiedIp": "127.0.0.1"
+  }
+}]

@@ -1,0 +1,72 @@
+[{
+  "_id": "68c923ad5f9d02041d682001",
+  "Code": "STAND",
+  "Name": "Standard",
+  "Description": "Normal processing time as per embassy/consulate rules.",
+  "ProcessingTime": {
+    "MinValue": 5,
+    "MaxValue": 7,
+    "Unit": "DAYS"
+  },
+  "Status": "Active",
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-01-27T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-01-27T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  }
+},
+{
+  "_id": "68c923ad5f9d02041d682002",
+  "Code": "EXPRS",
+  "Name": "Express",
+  "Description": "Faster-than-standard processing, subject to extra fee.",
+  "ProcessingTime": {
+    "MinValue": 2,
+    "MaxValue": 3,
+    "Unit": "DAYS"
+  },
+  "Status": "Active",
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-01-27T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-01-27T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  }
+},
+{
+  "_id": "68c923ad5f9d02041d682003",
+  "Code": "SUPRX",
+  "Name": "Super Express",
+  "Description": "Priority/urgent processing at premium cost.",
+  "ProcessingTime": {
+    "MinValue": 1,
+    "MaxValue": 1,
+    "Unit": "DAYS"
+  },
+  "Status": "Active",
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-01-27T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-01-27T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  }
+}]

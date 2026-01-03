@@ -1,0 +1,33 @@
+[{
+  "_id": {
+    "$oid": "68ca528e9ec13a1061415412"
+  },
+  "Code": "US",
+  "ISO": "USA",
+  "Name": "United States",
+  "Currency": {
+    "Code": "USD",
+    "Name": "US Dollar",
+    "Symbol": "$"
+  },
+  "DialingCode": "+1",
+  "Region": "North America",
+  "Flags": [
+    "Non-Schengen",
+    "Non-EU"
+  ],
+  "Languages": [
+    "English"
+  ],
+  "IsActive": true,
+  "Meta": {
+    "CreatedAt": {
+      "$date": "2025-09-17T12:00:00.000Z"
+    },
+    "UpdatedAt": {
+      "$date": "2025-09-17T12:00:00.000Z"
+    },
+    "CreatedBy": "system",
+    "UpdatedBy": "admin"
+  }
+}]

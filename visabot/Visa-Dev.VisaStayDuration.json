@@ -1,0 +1,63 @@
+[{
+  "_id": "68c923ad5f9d02041d680001",
+  "Code": "ST14D",
+  "Name": "14 Days",
+  "Description": "Visa permits a maximum stay of 14 days per visit.",
+  "Value": 14,
+  "Unit": "DAYS",
+  "Status": "Active",
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-01-27T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-01-27T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  }
+},
+{
+  "_id": "68c923ad5f9d02041d680002",
+  "Code": "ST30D",
+  "Name": "30 Days",
+  "Description": "Visa permits a maximum stay of 30 days per visit.",
+  "Value": 30,
+  "Unit": "DAYS",
+  "Status": "Active",
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-01-27T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-01-27T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  }
+},
+{
+  "_id": "68c923ad5f9d02041d680003",
+  "Code": "ST90D",
+  "Name": "90 Days",
+  "Description": "Visa permits a maximum stay of 90 days per visit.",
+  "Value": 90,
+  "Unit": "DAYS",
+  "Status": "Active",
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-01-27T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-01-27T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  }
+}]

@@ -1,0 +1,63 @@
+[{
+  "_id": "68c923ad5f9d02041d681001",
+  "Code": "WIN30",
+  "Name": "30 Days Window",
+  "Description": "Visa must be used (first entry) within 30 days of issue.",
+  "Value": 30,
+  "Unit": "DAYS",
+  "Status": "Active",
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-01-27T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-01-27T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  }
+},
+{
+  "_id": "68c923ad5f9d02041d681002",
+  "Code": "WIN90",
+  "Name": "90 Days Window",
+  "Description": "Visa must be used (first entry) within 90 days of issue.",
+  "Value": 90,
+  "Unit": "DAYS",
+  "Status": "Active",
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-01-27T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-01-27T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  }
+},
+{
+  "_id": "68c923ad5f9d02041d681003",
+  "Code": "WIN06",
+  "Name": "6 Months Window",
+  "Description": "Visa must be used (first entry) within 6 months of issue.",
+  "Value": 6,
+  "Unit": "MONTHS",
+  "Status": "Active",
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-01-27T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-01-27T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  }
+}]

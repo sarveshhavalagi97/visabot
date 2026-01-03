@@ -1,0 +1,80 @@
+[{
+  "_id": "68c923ad5f9d02041d67d001",
+  "Code": "EVIS",
+  "Name": "eVisa",
+  "Description": "Visa applied and issued entirely online in electronic format.",
+  "Status": "Active",
+  "Priority": 1,
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-01-27T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-01-27T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  }
+},
+{
+  "_id": "68c923ad5f9d02041d67d002",
+  "Code": "ETA",
+  "Name": "Electronic Travel Authorization",
+  "Description": "Digital pre-authorization to travel, linked electronically to the passport.",
+  "Priority": 2,
+  "Status": "Active",
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-01-27T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-01-27T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  }
+},
+{
+  "_id": "68c923ad5f9d02041d67d003",
+  "Code": "STKR",
+  "Name": "Sticker Visa",
+  "Description": "Traditional visa sticker stamped or affixed physically on the passport.",
+  "Priority": 3,
+  "Status": "Active",
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-01-27T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-01-27T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  }
+},
+{
+  "_id": "68c923ad5f9d02041d67d004",
+  "Code": "VOA",
+  "Name": "Visa on Arrival",
+  "Description": "Visa issued to eligible travelers directly upon arrival at border/airport.",
+  "Priority": 4,
+  "Status": "Active",
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-01-27T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-01-27T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  }
+}]

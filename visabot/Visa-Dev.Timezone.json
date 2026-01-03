@@ -1,0 +1,42 @@
+[{
+  "_id": "68da7d09872198361965b876",
+  "IsoCode2": "IN",
+  "Name": "India Standard Time",
+  "IataTimeZone": "Asia/Kolkata",
+  "UtcOffset": "+05:30",
+  "UtcOffsetMinutes": 330,
+  "Abbreviation": "IST",
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-01-27T11:10:15.901Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-01-27T11:10:15.901Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  }
+},
+{
+  "_id": "68da7dd2872198361965b877",
+  "IsoCode2": "AE",
+  "Name": "Gulf Standard Time",
+  "IataTimeZone": "Asia/Dubai",
+  "UtcOffset": "+04:00",
+  "UtcOffsetMinutes": 240,
+  "Abbreviation": "GST",
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-01-27T11:10:15.901Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-01-27T11:10:15.901Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  }
+}]

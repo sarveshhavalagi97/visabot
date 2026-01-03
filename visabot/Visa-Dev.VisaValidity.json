@@ -1,0 +1,42 @@
+[{
+  "_id": "68e37559872198361965ba59",
+  "Code": "VV90D",
+  "Name": "90 Days Validity",
+  "Description": "Visa is valid for 90 days from the date of issue,Entry after 90 days will require a new visa.",
+  "Value": 90,
+  "Unit": "DAYS",
+  "Status": "Active",
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-01-27T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-01-27T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  }
+},
+{
+  "_id": "68e3759a872198361965ba5b",
+  "Code": "VV365D",
+  "Name": "365 Days Validity",
+  "Description": "Visa is valid for 365 days from the date of issue,Entry after 365 days will require a new visa.",
+  "Value": 365,
+  "Unit": "DAYS",
+  "Status": "Active",
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-01-27T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-01-27T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  }
+}]

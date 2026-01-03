@@ -1,0 +1,45 @@
+[{
+  "_id": "68e2516e872198361965b9eb",
+  "IsoCode2": "AE",
+  "Taxes": [
+    {
+      "Name": "Processing Tax",
+      "Percentage": 8,
+      "AppliesOn": [
+        "BASE_FEE",
+        "EXPRESS_FEE"
+      ],
+      "Status": "ACTIVE"
+    },
+    {
+      "Name": "Service Fee Tax",
+      "Percentage": 5,
+      "AppliesOn": [
+        "BASE_FEE",
+        "SERVICE_FEE"
+      ],
+      "Status": "ACTIVE"
+    },
+    {
+      "Name": "VAT",
+      "Percentage": 5,
+      "AppliesOn": [
+        "ALL_FEE_TYPES"
+      ],
+      "Status": "ACTIVE"
+    }
+  ],
+  "Status": "ACTIVE",
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-01-27T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-01-27T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  }
+}]

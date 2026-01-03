@@ -1,0 +1,158 @@
+[
+
+{
+  "_id": "4",
+  "Meta": {},
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-01-27T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "flag-ext-migration",
+    "ModifiedAt": {
+      "$date": "2025-11-07T07:27:31.233Z"
+    },
+    "ModifiedIp": "127.0.0.1"
+  },
+  "IsoCode2": "IN",
+  "IsoCode3": "IND",
+  "IsdCode": "91",
+  "Flag": "in.webp",
+  "Symbol": "₹",
+  "CurrencyCode": "INR",
+  "TimeZone": "",
+  "UtcOffset": 330,
+  "Contents": {
+    "en-US": {
+      "Name": "India",
+      "Nationality": "Indian",
+      "Demonym": "Indians",
+      "CurrencyName": "INR - Indian Rupee",
+      "PopularCities": ["Delhi", "Mumbai", "Bangalore", "Chennai", "Kolkata"],
+      "Acronyms": [
+        "IND"
+      ]
+    },
+    "ar-AE": {
+      "Name": "الهند",
+      "Nationality": "هندي",
+      "Demonym": "",
+      "CurrencyName": "INR - Indian Rupee",
+      "PopularCities": ["دلهي", "مومباي", "بنغالور", "تشيناي", "كولكاتا"],
+      "Acronyms": [
+        "IND"
+      ]
+    }
+  },
+  "Status": "ACTIVE",
+  "Continent": "Asia",
+  "DestinationType": [],
+  "SchemaVersion": "v1"
+},
+{
+  "_id": "5",
+  "Meta": {},
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-01-27T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "flag-ext-migration",
+    "ModifiedAt": {
+      "$date": "2025-11-07T07:27:31.233Z"
+    },
+    "ModifiedIp": "127.0.0.1"
+  },
+  "IsoCode2": "AE",
+  "IsoCode3": "ARE",
+  "IsdCode": "971",
+  "Flag": "ae.webp",
+  "Symbol": "د.إ",
+  "CurrencyCode": "AED",
+  "TimeZone": "",
+  "UtcOffset": 240,
+  "Contents": {
+    "en-US": {
+      "Name": "United Arab Emirates",
+      "Nationality": "Emirati",
+      "Demonym": "Emiratis",
+      "CurrencyName": "AED - UAE Dirham",
+      "PopularCities": ["Dubai", "Abu Dhabi", "Sharjah", "Ajman", "Ras Al Khaimah"],
+      "Acronyms": [
+        "UAE"
+      ]
+    },
+    "ar-AE": {
+      "Name": "الإمارات العربية المتحدة",
+      "Nationality": "إماراتي",
+      "Demonym": "",
+      "CurrencyName": "AED - UAE Dirham",
+      "PopularCities": ["دبي", "أبو ظبي", "الشارقة", "عجمان", "رأس الخيمة"],
+      "Acronyms": [
+        "UAE"
+      ]
+    }
+  },
+  "Status": "ACTIVE",
+  "Continent": "Asia",
+  "DestinationType": [],
+  "SchemaVersion": "v1"
+},
+
+{
+  "_id": "6",
+  "Meta": {},
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-01-27T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "flag-ext-migration",
+    "ModifiedAt": {
+      "$date": "2025-11-07T07:27:31.233Z"
+    },
+    "ModifiedIp": "127.0.0.1"
+  },
+  "IsoCode2": "US",
+  "IsoCode3": "USA",
+  "IsdCode": "1",
+  "Flag": "us.webp",
+  "Symbol": "$",
+  "CurrencyCode": "USD",
+  "TimeZone": "",
+  "UtcOffset": -300,
+  "Contents": {
+    "en-US": {
+      "Name": "United States of America",
+      "Nationality": "American",
+      "Demonym": "Americans",
+      "CurrencyName": "USD - US Dollar",
+      "PopularCities": ["New York", "Los Angeles", "Chicago", "Houston", "Miami"],
+      "Acronyms": [
+        "USA",
+        "US"
+      ]
+    },
+    "ar-AE": {
+      "Name": "الولايات المتحدة الأمريكية",
+      "Nationality": "أمريكي",
+      "Demonym": "",
+      "CurrencyName": "USD - US Dollar",
+      "PopularCities": ["نيويورك", "لوس أنجلوس", "شيكاغو", "هيوستن", "ميامي"],
+      "Acronyms": [
+        "USA",
+        "US"
+      ]
+    }
+  },
+  "Status": "ACTIVE",
+  "Continent": "North America",
+  "DestinationType": [],
+  "SchemaVersion": "v1"
+}
+
+
+]

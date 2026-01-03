@@ -1,0 +1,62 @@
+[{
+  "_id": "68e33584872198361965ba09",
+  "Documents": [
+    {
+      "DocCode": "PASSPORT",
+      "Name": "Passport",
+      "Description": "Primary travel identification document, valid for at least 6 months beyond travel date.",
+      "IsMandatory": true,
+      "DefaultIcon": "passport_icon.png",
+      "Notes": "Must contain minimum 2 blank pages for visa stamps.",
+      "Status": "ACTIVE"
+    },
+    {
+      "DocCode": "PHOTO",
+      "Name": "Passport Size Photograph",
+      "Description": "Recent color photograph meeting embassy specifications (usually 35x45mm, white background).",
+      "IsMandatory": true,
+      "DefaultIcon": "photo_icon.png",
+      "Notes": "Should be taken within the last 6 months.",
+      "Status": "ACTIVE"
+    },
+    {
+      "DocCode": "TRAVEL_ITINERARY",
+      "Name": "Travel Itinerary / Flight Booking",
+      "Description": "Details of intended travel including entry and exit dates, and flight booking confirmation.",
+      "IsMandatory": true,
+      "DefaultIcon": "itinerary_icon.png",
+      "Notes": "Tentative bookings are usually acceptable.",
+      "Status": "ACTIVE"
+    },
+    {
+      "DocCode": "ACCOMMODATION_PROOF",
+      "Name": "Proof of Accommodation",
+      "Description": "Evidence of stay arrangements such as hotel reservation or invitation letter from host.",
+      "IsMandatory": true,
+      "DefaultIcon": "hotel_icon.png",
+      "Notes": "Must cover the entire duration of stay.",
+      "Status": "ACTIVE"
+    },
+    {
+      "DocCode": "FINANCIAL_PROOF",
+      "Name": "Proof of Financial Means",
+      "Description": "Recent bank statements or sponsor letter showing sufficient funds for travel expenses.",
+      "IsMandatory": true,
+      "DefaultIcon": "finance_icon.png",
+      "Notes": "Generally, the last 3–6 months of statements are required.",
+      "Status": "ACTIVE"
+    }
+  ],
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-01-27T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-01-27T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  }
+}]

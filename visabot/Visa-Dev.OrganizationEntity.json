@@ -1,0 +1,62 @@
+[{
+  "_id": "68df7149872198361965b962",
+  "OrgId": "68db81c3872198361965b8c9",
+  "Name": "Musafir India",
+  "LegalName": "Musafir India Private Limited",
+  "IsoCode2": "IN",
+  "CurrencyCode": "INR",
+  "IataTimeZone": "Asia/Dubai",
+  "Address": {
+    "LegalAddress": {
+      "AddressLine1": "Office 801, Tower B, EON Free Zone, Kharadi, Pune, India",
+      "CityId": null,
+      "State": null,
+      "CountryCode": "IN",
+      "PostalCode": null,
+      "Latitude": null,
+      "Longitude": null
+    },
+    "BillingAddress": {
+      "AddressLine1": "Office 801, Tower B, EON Free Zone, Kharadi, Pune, India",
+      "CityId": null,
+      "State": null,
+      "CountryCode": "IN",
+      "PostalCode": null,
+      "Latitude": null,
+      "Longitude": null,
+      "SameAsLegalAddress": true
+    },
+    "OfficeLocations": []
+  },
+  "Finance": {
+    "FiscalYearStart": null,
+    "TaxRegistrationNumberType": "VAT",
+    "TRN": "IN27AAECM1234F1Z5",
+    "RegistrationNumber": null,
+    "SupportingDocumentFiles": []
+  },
+  "Status": "ACTIVE",
+  "Tracking": {
+    "CreatedBy": "6880d5243dc03d7b818b39f7",
+    "CreatedAt": {
+      "$date": "2025-09-14T08:25:45.361Z"
+    },
+    "CreatedIp": "192.168.1.11",
+    "ModifiedBy": "6880d5243dc03d7b818b316c",
+    "ModifiedAt": {
+      "$date": "2025-09-14T08:25:45.361Z"
+    },
+    "ModifiedIp": "192.168.1.11"
+  },
+  "UploadedLogoFiles": [
+    {
+      "Name": "CompanyLogo_52.png",
+      "Url": "https://placekitten.com/163/90",
+      "MediaType": "image/png",
+      "Status": "ACTIVE",
+      "UpdatedAt": {
+        "$date": "2025-09-02T06:46:25.825Z"
+      }
+    }
+  ]
+}]

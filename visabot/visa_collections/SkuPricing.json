@@ -1,0 +1,418 @@
+[
+{
+  "_id": "690bfd0dbd7832d1ae0592fa",
+  "SkuId": "68e3911a872198361965ba6b",
+  "EntityId": "68df7149872198361965b962",
+  "AvailableUnits": 200,
+  "Processing": {
+    "ProcessingTime": {
+      "MinDays": 2,
+      "MaxDays": 4,
+      "Unit": "DAYS",
+      "Description": "Express visa processing time in business days"
+    },
+    "LeadTime": {
+      "Days": 1,
+      "Unit": "DAYS",
+      "Description": "Minimum buffer before travel date"
+    },
+    "TotalTimeline": {
+      "MinDays": 3,
+      "MaxDays": 5,
+      "Description": "Processing + Lead time (business days)"
+    }
+  },
+  "VendorCosts": [
+    {
+      "Code": "ABC",
+      "IsPrimary": true,
+      "TaxableAmount": {
+        "$numberDecimal": "32000.00"
+      },
+      "NonTaxableAmount": {
+        "$numberDecimal": "5000.00"
+      },
+      "TaxRate": 18,
+      "TaxAmount": {
+        "$numberDecimal": "5760.00"
+      },
+      "CostBeforeTax": {
+        "$numberDecimal": "37000.00"
+      },
+      "TotalCost": {
+        "$numberDecimal": "42760.00"
+      },
+      "CurrencyCode": "INR",
+      "Tracking": {
+        "CreatedAt": {
+          "$date": "2025-02-10T09:00:00.000Z"
+        },
+        "UpdatedAt": {
+          "$date": "2025-02-10T09:00:00.000Z"
+        },
+        "ChangeLog": []
+      }
+    },
+    {
+      "Code": "VFS",
+      "IsPrimary": false,
+      "TaxableAmount": {
+        "$numberDecimal": "29500.00"
+      },
+      "NonTaxableAmount": {
+        "$numberDecimal": "4500.00"
+      },
+      "TaxRate": 18,
+      "TaxAmount": {
+        "$numberDecimal": "5310.00"
+      },
+      "CostBeforeTax": {
+        "$numberDecimal": "34000.00"
+      },
+      "TotalCost": {
+        "$numberDecimal": "39310.00"
+      },
+      "CurrencyCode": "INR",
+      "Tracking": {
+        "CreatedAt": {
+          "$date": "2025-02-10T09:00:00.000Z"
+        },
+        "UpdatedAt": {
+          "$date": "2025-02-10T09:00:00.000Z"
+        },
+        "ChangeLog": []
+      }
+    },
+    {
+      "Code": "BLS",
+      "IsPrimary": false,
+      "TaxableAmount": {
+        "$numberDecimal": "34500.00"
+      },
+      "NonTaxableAmount": {
+        "$numberDecimal": "4000.00"
+      },
+      "TaxRate": 18,
+      "TaxAmount": {
+        "$numberDecimal": "6210.00"
+      },
+      "CostBeforeTax": {
+        "$numberDecimal": "38500.00"
+      },
+      "TotalCost": {
+        "$numberDecimal": "44710.00"
+      },
+      "CurrencyCode": "INR",
+      "Tracking": {
+        "CreatedAt": {
+          "$date": "2025-02-10T09:00:00.000Z"
+        },
+        "UpdatedAt": {
+          "$date": "2025-02-10T09:00:00.000Z"
+        },
+        "ChangeLog": []
+      }
+    }
+  ],
+  "CostSummary": {
+    "AverageTotalCost": {
+      "$numberDecimal": "42260.00"
+    },
+    "PrimaryVendorCode": "GER-PRIM",
+    "UpdatedAt": {
+      "$date": "2025-02-10T09:00:00.000Z"
+    }
+  },
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-02-10T09:00:00.000Z"
+    },
+    "CreatedIp": "192.168.1.20",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-02-10T09:00:00.000Z"
+    },
+    "ModifiedIp": "192.168.1.20"
+  },
+  "SchemaVersion": "v1"
+},
+
+{
+  "_id": "690bfd0dbd7832d1ae0592fb",
+  "SkuId": "69085480c3599f253833c7fa",
+  "EntityId": "68df7149872198361965b962",
+  "AvailableUnits": 500,
+  "Processing": {
+    "ProcessingTime": {
+      "MinDays": 1,
+      "MaxDays": 2,
+      "Unit": "DAYS",
+      "Description": "Express visa processing time in business days"
+    },
+    "LeadTime": {
+      "Days": 2,
+      "Unit": "DAYS",
+      "Description": "Minimum buffer before travel date"
+    },
+    "TotalTimeline": {
+      "MinDays": 2,
+      "MaxDays": 3,
+      "Description": "Processing + Lead time (business days)"
+    }
+  },
+  "VendorCosts": [
+    {
+      "Code": "ABC",
+      "IsPrimary": true,
+      "TaxableAmount": {
+        "$numberDecimal": "42000.00"
+      },
+      "NonTaxableAmount": {
+        "$numberDecimal": "7000.00"
+      },
+      "TaxRate": 18,
+      "TaxAmount": {
+        "$numberDecimal": "6760.00"
+      },
+      "CostBeforeTax": {
+        "$numberDecimal": "60000.00"
+      },
+      "TotalCost": {
+        "$numberDecimal": "62760.00"
+      },
+      "CurrencyCode": "INR",
+      "Tracking": {
+        "CreatedAt": {
+          "$date": "2025-02-10T09:00:00.000Z"
+        },
+        "UpdatedAt": {
+          "$date": "2025-02-10T09:00:00.000Z"
+        },
+        "ChangeLog": []
+      }
+    },
+    {
+      "Code": "VFS",
+      "IsPrimary": false,
+      "TaxableAmount": {
+        "$numberDecimal": "29500.00"
+      },
+      "NonTaxableAmount": {
+        "$numberDecimal": "4500.00"
+      },
+      "TaxRate": 18,
+      "TaxAmount": {
+        "$numberDecimal": "5310.00"
+      },
+      "CostBeforeTax": {
+        "$numberDecimal": "34000.00"
+      },
+      "TotalCost": {
+        "$numberDecimal": "39310.00"
+      },
+      "CurrencyCode": "INR",
+      "Tracking": {
+        "CreatedAt": {
+          "$date": "2025-02-10T09:00:00.000Z"
+        },
+        "UpdatedAt": {
+          "$date": "2025-02-10T09:00:00.000Z"
+        },
+        "ChangeLog": []
+      }
+    },
+    {
+      "Code": "BLS",
+      "IsPrimary": false,
+      "TaxableAmount": {
+        "$numberDecimal": "34500.00"
+      },
+      "NonTaxableAmount": {
+        "$numberDecimal": "4000.00"
+      },
+      "TaxRate": 18,
+      "TaxAmount": {
+        "$numberDecimal": "6210.00"
+      },
+      "CostBeforeTax": {
+        "$numberDecimal": "38500.00"
+      },
+      "TotalCost": {
+        "$numberDecimal": "44710.00"
+      },
+      "CurrencyCode": "INR",
+      "Tracking": {
+        "CreatedAt": {
+          "$date": "2025-02-10T09:00:00.000Z"
+        },
+        "UpdatedAt": {
+          "$date": "2025-02-10T09:00:00.000Z"
+        },
+        "ChangeLog": []
+      }
+    }
+  ],
+  "CostSummary": {
+    "AverageTotalCost": {
+      "$numberDecimal": "42260.00"
+    },
+    "PrimaryVendorCode": "GER-PRIM",
+    "UpdatedAt": {
+      "$date": "2025-02-10T09:00:00.000Z"
+    }
+  },
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-02-10T09:00:00.000Z"
+    },
+    "CreatedIp": "192.168.1.20",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-02-10T09:00:00.000Z"
+    },
+    "ModifiedIp": "192.168.1.20"
+  },
+  "SchemaVersion": "v1"
+},
+
+{
+  "_id": "690bfd0dbd7832d1ae0592fc",
+  "SkuId": "690d7ddfbd7832d1ae059385",
+  "EntityId": "68df7149872198361965b962",
+  "AvailableUnits": 400,
+  "Processing": {
+    "ProcessingTime": {
+      "MinDays": 3,
+      "MaxDays": 4,
+      "Unit": "DAYS",
+      "Description": "Express visa processing time in business days"
+    },
+    "LeadTime": {
+      "Days": 3,
+      "Unit": "DAYS",
+      "Description": "Minimum buffer before travel date"
+    },
+    "TotalTimeline": {
+      "MinDays": 6,
+      "MaxDays": 7,
+      "Description": "Processing + Lead time (business days)"
+    }
+  },
+  "VendorCosts": [
+    {
+      "Code": "ABC",
+      "IsPrimary": true,
+      "TaxableAmount": {
+        "$numberDecimal": "12000.00"
+      },
+      "NonTaxableAmount": {
+        "$numberDecimal": "4000.00"
+      },
+      "TaxRate": 18,
+      "TaxAmount": {
+        "$numberDecimal": "4760.00"
+      },
+      "CostBeforeTax": {
+        "$numberDecimal": "27000.00"
+      },
+      "TotalCost": {
+        "$numberDecimal": "32760.00"
+      },
+      "CurrencyCode": "INR",
+      "Tracking": {
+        "CreatedAt": {
+          "$date": "2025-02-10T09:00:00.000Z"
+        },
+        "UpdatedAt": {
+          "$date": "2025-02-10T09:00:00.000Z"
+        },
+        "ChangeLog": []
+      }
+    },
+    {
+      "Code": "VFS",
+      "IsPrimary": false,
+      "TaxableAmount": {
+        "$numberDecimal": "29500.00"
+      },
+      "NonTaxableAmount": {
+        "$numberDecimal": "4500.00"
+      },
+      "TaxRate": 18,
+      "TaxAmount": {
+        "$numberDecimal": "5310.00"
+      },
+      "CostBeforeTax": {
+        "$numberDecimal": "34000.00"
+      },
+      "TotalCost": {
+        "$numberDecimal": "39310.00"
+      },
+      "CurrencyCode": "INR",
+      "Tracking": {
+        "CreatedAt": {
+          "$date": "2025-02-10T09:00:00.000Z"
+        },
+        "UpdatedAt": {
+          "$date": "2025-02-10T09:00:00.000Z"
+        },
+        "ChangeLog": []
+      }
+    },
+    {
+      "Code": "BLS",
+      "IsPrimary": false,
+      "TaxableAmount": {
+        "$numberDecimal": "34500.00"
+      },
+      "NonTaxableAmount": {
+        "$numberDecimal": "4000.00"
+      },
+      "TaxRate": 18,
+      "TaxAmount": {
+        "$numberDecimal": "6210.00"
+      },
+      "CostBeforeTax": {
+        "$numberDecimal": "38500.00"
+      },
+      "TotalCost": {
+        "$numberDecimal": "44710.00"
+      },
+      "CurrencyCode": "INR",
+      "Tracking": {
+        "CreatedAt": {
+          "$date": "2025-02-10T09:00:00.000Z"
+        },
+        "UpdatedAt": {
+          "$date": "2025-02-10T09:00:00.000Z"
+        },
+        "ChangeLog": []
+      }
+    }
+  ],
+  "CostSummary": {
+    "AverageTotalCost": {
+      "$numberDecimal": "42260.00"
+    },
+    "PrimaryVendorCode": "GER-PRIM",
+    "UpdatedAt": {
+      "$date": "2025-02-10T09:00:00.000Z"
+    }
+  },
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-02-10T09:00:00.000Z"
+    },
+    "CreatedIp": "192.168.1.20",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-02-10T09:00:00.000Z"
+    },
+    "ModifiedIp": "192.168.1.20"
+  },
+  "SchemaVersion": "v1"
+}
+]

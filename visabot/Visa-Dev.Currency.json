@@ -1,0 +1,60 @@
+[{
+  "_id": "68da73f6872198361965b862",
+  "IsoCode2": "US",
+  "Code": "USD",
+  "Name": "US Dollar",
+  "Symbol": "$",
+  "Status": "ACTIVE",
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-03-01T10:00:00.000Z"
+    },
+    "CreatedIp": "192.0.2.100",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-04-28T09:00:00.000Z"
+    },
+    "ModifiedIp": "192.0.2.101"
+  }
+},
+{
+  "_id": "68da7c64872198361965b86f",
+  "IsoCode2": "IN",
+  "Code": "INR",
+  "Name": "Indian Rupee",
+  "Symbol": "₹",
+  "Status": "ACTIVE",
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-03-01T10:00:00.000Z"
+    },
+    "CreatedIp": "192.0.2.100",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-04-28T09:00:00.000Z"
+    },
+    "ModifiedIp": "192.0.2.101"
+  }
+},
+{
+  "_id": "68da7e45872198361965b879",
+  "IsoCode2": "AE",
+  "Code": "AED",
+  "Name": "United Arab Emirates Dirham",
+  "Symbol": "د.إ",
+  "Status": "ACTIVE",
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-03-01T10:00:00.000Z"
+    },
+    "CreatedIp": "192.0.2.100",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-04-28T09:00:00.000Z"
+    },
+    "ModifiedIp": "192.0.2.101"
+  }
+}]

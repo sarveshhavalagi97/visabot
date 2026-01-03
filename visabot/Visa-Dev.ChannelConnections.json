@@ -1,0 +1,42 @@
+[{
+  "_id": "68dfa999872198361965b988",
+  "Name": "Cleartrip IN",
+  "EntityId": "68df7149872198361965b962",
+  "CurrencyCode": "INR",
+  "RateType": [
+    "FLAT"
+  ],
+  "BuyerType": "B2B",
+  "Notes": "Standard rate",
+  "ApiKeys": [
+    {
+      "ApiKeyHash": "f5b8e9abcd123...",
+      "Permissions": [
+        "READ"
+      ],
+      "Status": "ACTIVE",
+      "IpWhitelist": [
+        "203.0.113.1"
+      ],
+      "CreatedAt": {
+        "$date": "2025-01-27T10:54:12.783Z"
+      },
+      "CreatedBy": "67615bd9cd58ac147c2710be",
+      "RevokedAt": null,
+      "RevokedBy": ""
+    }
+  ],
+  "Status": "ACTIVE",
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-01-27T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-01-27T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  }
+}]

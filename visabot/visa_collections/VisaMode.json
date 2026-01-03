@@ -1,0 +1,363 @@
+[
+{
+  "_id": "68c923ad5f9d02041d67d001",
+  "Code": "EVIS",
+  "Contents": {
+    "en-US": {
+      "Name": "eVisa",
+      "Description": "Visa applied and issued entirely online in electronic format."
+    },
+    "ar-AE": {
+      "Name": "تأشيرة إلكترونية",
+      "Description": "تُقدم وتصدر التأشيرة بالكامل عبر الإنترنت بصيغة إلكترونية."
+    }
+  },
+  "Status": "Active",
+  "Priority": 1,
+  "Icon": "evisa.webp",
+  "Steps": [
+    {
+      "Order": 1,
+      "Title": {
+        "en-US": "Check eligibility",
+        "ar-AE": "تحقق من الأهلية"
+      },
+      "Description": {
+        "en-US": "Select your nationality to see if an eVisa is available",
+        "ar-AE": "اختر جنسيتك لمعرفة ما إذا كانت التأشيرة الإلكترونية متاحة"
+      }
+    },
+    {
+      "Order": 2,
+      "Title": {
+        "en-US": "Apply online",
+        "ar-AE": "قدّم الطلب عبر الإنترنت"
+      },
+      "Description": {
+        "en-US": "Fill out the online form and attach your documents",
+        "ar-AE": "املأ النموذج عبر الإنترنت وأرفق مستنداتك"
+      }
+    },
+    {
+      "Order": 3,
+      "Title": {
+        "en-US": "Receive approval",
+        "ar-AE": "استلم الموافقة"
+      },
+      "Description": {
+        "en-US": "Get your visa approval via email within 24–48 hours",
+        "ar-AE": "احصل على موافقة التأشيرة عبر البريد الإلكتروني خلال 24-48 ساعة"
+      }
+    },
+    {
+      "Order": 4,
+      "Title": {
+        "en-US": "Travel to destination",
+        "ar-AE": "السفر إلى الوجهة"
+      },
+      "Description": {
+        "en-US": "Print your visa and present it at immigration on arrival",
+        "ar-AE": "اطبع التأشيرة وقدّمها في الهجرة عند الوصول"
+      }
+    }
+  ],
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-01-27T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-01-27T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  },
+  "SchemaVersion": "v1"
+},
+{
+  "_id": "68c923ad5f9d02041d67d002",
+  "Code": "ETA",
+  "Contents": {
+    "en-US": {
+      "Name": "Electronic Travel Authorization",
+      "Description": "Digital pre-authorization to travel, linked electronically to the passport."
+    },
+    "ar-AE": {
+      "Name": "تفويض السفر الإلكتروني",
+      "Description": "تفويض رقمي مسبق للسفر، مرتبط إلكترونيًا بجواز السفر."
+    }
+  },
+  "Priority": 2,
+  "Icon": "eta.webp",
+  "Status": "Active",
+  "Steps": [
+    {
+      "Order": 1,
+      "Title": {
+        "en-US": "Check eligibility",
+        "ar-AE": "تحقق من الأهلية"
+      },
+      "Description": {
+        "en-US": "Select your nationality to see if ETA is available for your travel",
+        "ar-AE": "اختر جنسيتك لمعرفة ما إذا كان التفويض الإلكتروني متاحًا للسفر"
+      }
+    },
+    {
+      "Order": 2,
+      "Title": {
+        "en-US": "Apply online",
+        "ar-AE": "قدّم الطلب عبر الإنترنت"
+      },
+      "Description": {
+        "en-US": "Fill out the ETA application form and attach any required documents",
+        "ar-AE": "املأ نموذج طلب التفويض الإلكتروني وأرفق أي مستندات مطلوبة"
+      }
+    },
+    {
+      "Order": 3,
+      "Title": {
+        "en-US": "Make payment",
+        "ar-AE": "قم بالدفع"
+      },
+      "Description": {
+        "en-US": "Pay the ETA fee online to process your application",
+        "ar-AE": "قم بدفع رسوم التفويض الإلكتروني عبر الإنترنت لمعالجة طلبك"
+      }
+    },
+    {
+      "Order": 4,
+      "Title": {
+        "en-US": "Receive authorization",
+        "ar-AE": "استلم التفويض"
+      },
+      "Description": {
+        "en-US": "Receive your ETA confirmation via email, typically within 24 hours",
+        "ar-AE": "استلم تأكيد التفويض الإلكتروني عبر البريد الإلكتروني عادةً خلال 24 ساعة"
+      }
+    },
+    {
+      "Order": 5,
+      "Title": {
+        "en-US": "Travel",
+        "ar-AE": "سافر"
+      },
+      "Description": {
+        "en-US": "Present your ETA at immigration on arrival; no printed visa is needed if linked electronically",
+        "ar-AE": "قدّم التفويض الإلكتروني عند الهجرة عند الوصول؛ لا يلزم طباعة التأشيرة إذا تم ربطها إلكترونيًا"
+      }
+    }
+  ],
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-01-27T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-01-27T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  },
+  "SchemaVersion": "v1"
+},
+
+{
+  "_id": "68c923ad5f9d02041d67d003",
+  "Code": "STKR",
+  "Contents": {
+    "en-US": {
+      "Name": "Sticker Visa",
+      "Description": "Traditional visa sticker stamped or affixed physically on the passport."
+    },
+    "ar-AE": {
+      "Name": "تأشيرة ملصقة",
+      "Description": "تأشيرة تقليدية تُختم أو تُلصق فعليًا على جواز السفر."
+    }
+  },
+  "Priority": 3,
+  "Icon": "stickerVisa.webp",
+  "Status": "Active",
+  "Steps": [
+    {
+      "Order": 1,
+      "Title": {
+        "en-US": "Check eligibility",
+        "ar-AE": "تحقق من الأهلية"
+      },
+      "Description": {
+        "en-US": "Select your nationality to see if a sticker visa is required",
+        "ar-AE": "اختر جنسيتك لمعرفة ما إذا كانت التأشيرة الملصقة مطلوبة"
+      }
+    },
+    {
+      "Order": 2,
+      "Title": {
+        "en-US": "Prepare documents",
+        "ar-AE": "حضّر المستندات"
+      },
+      "Description": {
+        "en-US": "Gather passport, photographs, and other required documents",
+        "ar-AE": "جهّز جواز السفر والصور والمستندات المطلوبة الأخرى"
+      }
+    },
+    {
+      "Order": 3,
+      "Title": {
+        "en-US": "Submit application",
+        "ar-AE": "قدّم الطلب"
+      },
+      "Description": {
+        "en-US": "Submit your visa application at the embassy, consulate, or visa center",
+        "ar-AE": "قدّم طلب التأشيرة في السفارة أو القنصلية أو مركز التأشيرات"
+      }
+    },
+    {
+      "Order": 4,
+      "Title": {
+        "en-US": "Make payment",
+        "ar-AE": "قم بالدفع"
+      },
+      "Description": {
+        "en-US": "Pay the visa fee as instructed by the visa authority",
+        "ar-AE": "قم بدفع رسوم التأشيرة وفقًا لتعليمات السلطات المختصة"
+      }
+    },
+    {
+      "Order": 5,
+      "Title": {
+        "en-US": "Receive visa sticker",
+        "ar-AE": "استلم التأشيرة الملصقة"
+      },
+      "Description": {
+        "en-US": "Collect your passport with the visa sticker affixed",
+        "ar-AE": "استلم جواز سفرك مع التأشيرة الملصقة"
+      }
+    },
+    {
+      "Order": 6,
+      "Title": {
+        "en-US": "Travel",
+        "ar-AE": "سافر"
+      },
+      "Description": {
+        "en-US": "Present your passport with visa at immigration upon arrival",
+        "ar-AE": "قدّم جواز سفرك مع التأشيرة عند الهجرة عند الوصول"
+      }
+    }
+  ],
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-01-27T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-01-27T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  },
+  "SchemaVersion": "v1"
+},
+
+{
+  "_id": "68c923ad5f9d02041d67d004",
+  "Code": "VOA",
+  "Contents": {
+    "en-US": {
+      "Name": "Visa on Arrival",
+      "Description": "Visa issued to eligible travelers directly upon arrival at border/airport."
+    },
+    "ar-AE": {
+      "Name": "تأشيرة عند الوصول",
+      "Description": "تأشيرة تُصدر للمسافرين المؤهلين مباشرة عند الوصول إلى الحدود أو المطار."
+    }
+  },
+  "Priority": 4,
+  "Icon": "voa.webp",
+  "Status": "Active",
+  "Steps": [
+    {
+      "Order": 1,
+      "Title": {
+        "en-US": "Check eligibility",
+        "ar-AE": "تحقق من الأهلية"
+      },
+      "Description": {
+        "en-US": "Confirm if your nationality is eligible for a Visa on Arrival",
+        "ar-AE": "تحقق مما إذا كانت جنسيتك مؤهلة للحصول على تأشيرة عند الوصول"
+      }
+    },
+    {
+      "Order": 2,
+      "Title": {
+        "en-US": "Prepare documents",
+        "ar-AE": "حضّر المستندات"
+      },
+      "Description": {
+        "en-US": "Ensure you have a valid passport, passport-size photos, and required documents",
+        "ar-AE": "تأكد من أنك تمتلك جواز سفر صالح وصور بحجم جواز السفر والمستندات المطلوبة"
+      }
+    },
+    {
+      "Order": 3,
+      "Title": {
+        "en-US": "Travel to destination",
+        "ar-AE": "سافر إلى الوجهة"
+      },
+      "Description": {
+        "en-US": "Arrive at the border or airport where Visa on Arrival is available",
+        "ar-AE": "وصل إلى الحدود أو المطار حيث تتوفر تأشيرة عند الوصول"
+      }
+    },
+    {
+      "Order": 4,
+      "Title": {
+        "en-US": "Apply at immigration",
+        "ar-AE": "قدّم الطلب عند الهجرة"
+      },
+      "Description": {
+        "en-US": "Submit your documents and visa fee to immigration officers at arrival",
+        "ar-AE": "قدّم مستنداتك ورسوم التأشيرة لموظفي الهجرة عند الوصول"
+      }
+    },
+    {
+      "Order": 5,
+      "Title": {
+        "en-US": "Receive visa",
+        "ar-AE": "استلم التأشيرة"
+      },
+      "Description": {
+        "en-US": "Your visa will be stamped or affixed to your passport immediately",
+        "ar-AE": "سيتم ختم التأشيرة أو لصقها على جواز سفرك فوراً"
+      }
+    },
+    {
+      "Order": 6,
+      "Title": {
+        "en-US": "Travel within country",
+        "ar-AE": "سافر داخل الدولة"
+      },
+      "Description": {
+        "en-US": "Proceed through immigration and start your visit",
+        "ar-AE": "مر عبر الهجرة وابدأ زيارتك"
+      }
+    }
+  ],
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-01-27T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-01-27T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  },
+  "SchemaVersion": "v1"
+}
+]
